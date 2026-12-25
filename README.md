@@ -14,6 +14,18 @@ https://mcp.apify.com?tools=batumcakar/youtube-video-dna-analyzer,batumcakar/vid
 
 [Server manifest](server.json) · [Example configuration for clients using the servers key](mcp.json)
 
+## Gemini CLI
+
+```sh
+gemini extensions install https://github.com/batumcakar-code/short-video-analytics-mcp
+```
+
+Review the requested connection and sign in to Apify through OAuth. Choose either the extension or the remote URL above to avoid duplicate tools.
+
+## Registry
+
+[Official MCP Registry entry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.batumcakar-code%2Fshort-video-analytics-mcp/versions/latest)
+
 ## Try a question
 
 > Using the [five sample videos](examples/viral-video-outlier-finder.json), which video reached three times the typical views of its channel?

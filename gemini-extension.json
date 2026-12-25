@@ -1,0 +1,11 @@
+{
+  "name": "short-video-analytics",
+  "version": "1.0.0",
+  "description": "Analyze short video retention, hooks, competitors and editing pace through Apify. Paid runs plus platform usage.",
+  "mcpServers": {
+    "short-video-analytics": {
+      "httpUrl": "https://mcp.apify.com?tools=batumcakar/youtube-video-dna-analyzer,batumcakar/video-competitor-intelligence,batumcakar/viral-video-outlier-finder,batumcakar/video-hook-checker,batumcakar/reels-retention-analyzer",
+      "trust": false
+    }
+  }
+}
