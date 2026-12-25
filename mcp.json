@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "short-video-analytics": {
+      "type": "http",
+      "url": "https://mcp.apify.com?tools=batumcakar/youtube-video-dna-analyzer,batumcakar/video-competitor-intelligence,batumcakar/viral-video-outlier-finder,batumcakar/video-hook-checker,batumcakar/reels-retention-analyzer"
+    }
+  }
+}

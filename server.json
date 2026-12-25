@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.batumcakar-code/short-video-analytics-mcp",
+  "title": "Short Video Analytics",
+  "description": "Analyze Reels retention, video hooks, outliers and creator benchmarks via Apify. Paid runs.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/batumcakar-code/short-video-analytics-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://github.com/batumcakar-code/short-video-analytics-mcp#readme",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com?tools=batumcakar/youtube-video-dna-analyzer,batumcakar/video-competitor-intelligence,batumcakar/viral-video-outlier-finder,batumcakar/video-hook-checker,batumcakar/reels-retention-analyzer"
+    }
+  ]
+}

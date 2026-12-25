@@ -1,0 +1,32 @@
+[
+  {
+    "duration": 4.838005,
+    "finalPct": 45.31,
+    "topDrops": [
+      {
+        "start": 0,
+        "end": 1.04,
+        "text": "Why is the ocean blue?",
+        "startPct": 99.22,
+        "endPct": 78.91,
+        "dropPoints": 20.31
+      },
+      {
+        "start": 3.12,
+        "end": 4.74,
+        "text": "Look at the waves on a sunny day.",
+        "startPct": 57.42,
+        "endPct": 45.7,
+        "dropPoints": 11.72
+      },
+      {
+        "start": 1.36,
+        "end": 2.78,
+        "text": "Water absorbs red light.",
+        "startPct": 71.48,
+        "endPct": 60.11,
+        "dropPoints": 11.37
+      }
+    ]
+  }
+]

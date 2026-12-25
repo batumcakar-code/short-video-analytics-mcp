@@ -1,0 +1,49 @@
+[
+  {
+    "videosScored": 5,
+    "outlierCount": 1,
+    "ranking": [
+      {
+        "channel": "North",
+        "title": "Ice",
+        "views": 1200,
+        "baseline": 195,
+        "multiple": 6.154,
+        "outlier": true
+      },
+      {
+        "channel": "North",
+        "title": "Clouds",
+        "views": 220,
+        "baseline": 195,
+        "multiple": 1.128,
+        "outlier": false
+      },
+      {
+        "channel": "North",
+        "title": "Fog",
+        "views": 200,
+        "baseline": 205,
+        "multiple": 0.976,
+        "outlier": false
+      },
+      {
+        "channel": "North",
+        "title": "Snow",
+        "views": 190,
+        "baseline": 210,
+        "multiple": 0.905,
+        "outlier": false
+      },
+      {
+        "channel": "North",
+        "title": "Rain",
+        "views": 180,
+        "baseline": 210,
+        "multiple": 0.857,
+        "outlier": false
+      }
+    ],
+    "skippedChannels": []
+  }
+]

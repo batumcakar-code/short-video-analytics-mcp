@@ -1,0 +1,32 @@
+[
+  {
+    "sampleSize": 8,
+    "medianViewedPct": 74,
+    "features": [
+      {
+        "feature": "durationSec",
+        "spearman": 0.9048,
+        "topMedian": 26,
+        "overallMedian": 23.5
+      },
+      {
+        "feature": "wordsPerMinute",
+        "spearman": -0.9048,
+        "topMedian": 110.84,
+        "overallMedian": 116.2
+      },
+      {
+        "feature": "openingWords",
+        "spearman": -0.9048,
+        "topMedian": 5,
+        "overallMedian": 7.5
+      },
+      {
+        "feature": "cutsPerMinute",
+        "spearman": -0.381,
+        "topMedian": 12.76,
+        "overallMedian": 12.25
+      }
+    ]
+  }
+]

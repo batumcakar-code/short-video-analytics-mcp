@@ -1,0 +1,60 @@
+{
+  "rows": [
+    {
+      "durationSec": 20,
+      "words": 42,
+      "openingWords": 11,
+      "cuts": 4,
+      "avgViewedPct": 61
+    },
+    {
+      "durationSec": 21,
+      "words": 43,
+      "openingWords": 10,
+      "cuts": 5,
+      "avgViewedPct": 65
+    },
+    {
+      "durationSec": 22,
+      "words": 44,
+      "openingWords": 9,
+      "cuts": 6,
+      "avgViewedPct": 54
+    },
+    {
+      "durationSec": 23,
+      "words": 45,
+      "openingWords": 8,
+      "cuts": 4,
+      "avgViewedPct": 72
+    },
+    {
+      "durationSec": 24,
+      "words": 46,
+      "openingWords": 7,
+      "cuts": 5,
+      "avgViewedPct": 76
+    },
+    {
+      "durationSec": 25,
+      "words": 47,
+      "openingWords": 6,
+      "cuts": 6,
+      "avgViewedPct": 83
+    },
+    {
+      "durationSec": 26,
+      "words": 48,
+      "openingWords": 5,
+      "cuts": 4,
+      "avgViewedPct": 82
+    },
+    {
+      "durationSec": 27,
+      "words": 49,
+      "openingWords": 4,
+      "cuts": 5,
+      "avgViewedPct": 94
+    }
+  ]
+}

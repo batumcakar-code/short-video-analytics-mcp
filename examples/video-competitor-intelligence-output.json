@@ -1,0 +1,47 @@
+[
+  {
+    "channelCount": 2,
+    "postCount": 4,
+    "leader": "Hill",
+    "benchmark": [
+      {
+        "channel": "Hill",
+        "posts": 2,
+        "medianViews": 260,
+        "viewSharePct": 55.32,
+        "actionsPer1000": 111.54,
+        "topics": [
+          {
+            "topic": "Food",
+            "medianViews": 280,
+            "posts": 1
+          },
+          {
+            "topic": "Travel",
+            "medianViews": 240,
+            "posts": 1
+          }
+        ]
+      },
+      {
+        "channel": "Lake",
+        "posts": 2,
+        "medianViews": 210,
+        "viewSharePct": 44.68,
+        "actionsPer1000": 114.29,
+        "topics": [
+          {
+            "topic": "Food",
+            "medianViews": 320,
+            "posts": 1
+          },
+          {
+            "topic": "Travel",
+            "medianViews": 100,
+            "posts": 1
+          }
+        ]
+      }
+    ]
+  }
+]

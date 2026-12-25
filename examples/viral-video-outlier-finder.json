@@ -1,0 +1,29 @@
+{
+  "rows": [
+    {
+      "channel": "North",
+      "title": "Fog",
+      "views": 200
+    },
+    {
+      "channel": "North",
+      "title": "Rain",
+      "views": 180
+    },
+    {
+      "channel": "North",
+      "title": "Ice",
+      "views": 1200
+    },
+    {
+      "channel": "North",
+      "title": "Clouds",
+      "views": 220
+    },
+    {
+      "channel": "North",
+      "title": "Snow",
+      "views": 190
+    }
+  ]
+}
